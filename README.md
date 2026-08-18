@@ -1,4 +1,4 @@
-# 🛸 Welcome to PixxelByteStudio!
+# 🦆 Welcome to PixxelByteStudio!
 
 Welcome to my digital workbench. I am a **Full Stack Software Engineer** with two years of technical industry experience, dedicated to building clean user experiences, robust backends, and creative tech content. 
 
