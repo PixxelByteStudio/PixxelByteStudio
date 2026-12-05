@@ -1,6 +1,6 @@
 # 🦆 Welcome to PixxelByteStudio!
 
-Welcome to my digital workbench. I am a **Full Stack Software Engineer** with two years of technical industry experience, dedicated to building clean user experiences, robust backends, and creative tech content. 
+Welcome to my digital workbench. I am a **Full Stack Software Engineer** with three years of technical industry experience, dedicated to building clean user experiences, robust backends, and creative tech content. 
 
 This GitHub profile serves as the central hub for my open-source development, streaming side hustle projects, and automated infrastructure experiments.
 
@@ -27,5 +27,5 @@ This GitHub profile serves as the central hub for my open-source development, st
 ---
 
 ### 🎬 Connect & Watch
-* **🌐 Portfolio:** [Coming soon - Hosted on my private server infrastructure]
+* **🌐 Portfolio:** [Coming soon - Hosted on PixxelByte.Studio]
 * **💬 Ask me about:** Full-stack development with Spring Boot & React, user experience design, or setting up on-demand container environments.
