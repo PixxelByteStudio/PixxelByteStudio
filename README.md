@@ -179,7 +179,7 @@ Looking to partner with **PixxelByte**? I focus on discovering and sharing heart
 </p>
 
 <!-- COZY FOOTER -->
-<img align="left" src="./assets/sticker-heart-duck.png" width="85" alt="Rubber ducky holding a green heart" />
+<img align="left" src="./assets/heartDuck.png" width="85" alt="Rubber ducky holding a green heart" />
 
 **Outside the IDE:** Fueled by ice-cold Coca-Cola, hand-drawn doodles, and rubber-duckie collecting. Come hang out on [Twitch](https://twitch.tv/PixxelByte), [YouTube](https://youtube.com/@PixxelByte), [Instagram](https://www.instagram.com/pixxelbytehq/), and [TikTok](https://tiktok.com/@PixxelByte). <!-- TBD - Under Production. TODO: UNCOMMENT ONCE LANDING PAGE NO LONGER UNDER MAINTINENCE: , or visit [PixxelByte.Studio](https://pixxelbyte.studio) for more info! -->
 
